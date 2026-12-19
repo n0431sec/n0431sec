@@ -16,8 +16,8 @@
 
 ## 💼 Experience
 
-- 🛰️ **SOC Analyst**, field practical training at NSSF
-- 🎯 **Ethical Hacking**, field practical training
+- 🛰️ **SOC Analyst**
+- 🎯 **Ethical Hacking**
 
 ## 🔧 Tech Stack
 
@@ -38,6 +38,8 @@
 - 🥇 Certified Computer Forensics Analyst (CCFA), eSecurity Institute
 - 🥇 Ethical Hacker and Cyber Threat Management, Cisco Networking Academy
 - 🥇 Offensive Security Track, UrchinSec CyberSec Bootcamp
+- 🥇 Critical Infrastructure Protection (CIP), OPSWAT
+- 🥇 Certified Network Security Fundamentals (CNSF)
 
 ## 📂 Projects
 
